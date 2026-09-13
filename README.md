@@ -32,7 +32,7 @@ Listing this contact does not indicate approval of the current repository.
 
 The territorial study area is the Pine Ridge Reservation. Hydrologic analyses may include selected upstream, downstream, or nearby sites needed to describe connected watersheds and aquifers. Those sites are documented as context and must not be represented as being within OST lands solely because they occur in the analysis envelope.
 
-All project scope is defined in [`config/config.yaml`](config/config.yaml), including the study-area name, bounding box, dates, climate division, monitoring sites, inclusion rationales, and screening thresholds.
+All project scope is defined in [`config/config.yaml`](config/config.yaml), including the study-area name, projected context buffer, dates, climate division, monitoring sites, inclusion rationales, and screening thresholds.
 
 ## Notebook series
 
@@ -50,7 +50,7 @@ The notebooks are ordered and may consume outputs produced by earlier notebooks.
 
 Learners use a shared Python environment, trace public data into generated artifacts, inspect data quality and spatial coverage, explain transformations and limitations, distinguish screening results from approved decisions, and contribute a small reproducibility improvement through peer review. Detailed outcomes and completion evidence are in [`docs/learning_design.md`](docs/learning_design.md).
 
-Each notebook is designed for approximately 75–100 minutes. Instructors should review the [`facilitator guide`](docs/facilitator_guide.md) before delivery, particularly its governance pause conditions and interpretation protocol.
+Each notebook is designed for approximately 75-100 minutes. Instructors should review the [`facilitator guide`](docs/facilitator_guide.md) before delivery, particularly its governance pause conditions and interpretation protocol.
 
 ## Setup
 
@@ -103,3 +103,14 @@ See [`docs/data_sovereignty.md`](docs/data_sovereignty.md) for the draft data go
 ## Project copyright
 
 Copyright (c) 2026 Daear Consulting, LLC. See [COPYRIGHT](COPYRIGHT) and [LICENSE](LICENSE).
+
+
+## Corrected workflows and verification
+
+The September 2026 corrections restore the interactive map, cover the entire Census boundary, and repair water-quality units/sample identity, daily-flow statistics, monthly climate indicators and missing-data handling. See [correction notes](docs/corrections_2026_09.md).
+
+Open `outputs/01_interactive_hydrology_map.html` after notebook 01. Full-resolution contextual and reservation-clipped GIS layers accompany it. Shared tested calculations live in `src/series.py`, `src/metrics.py`, `src/public_data.py`, `src/water_quality.py` and `src/climate.py`; notebooks retain the guided interpretation activities.
+
+From the activated `tribal-water` environment at the repository root, run `python -m pytest tests -q`, then `python scripts/execute_notebooks.py` and `python scripts/verify_release.py`. For cached replay set `HYDROLOGY_OFFLINE=1`. The registered notebook kernel is `tribal-water`.
+
+Output manifests are generated from each run, and downstream workflows reject stale dependencies. Superseded outputs are archived separately. Missing annual or compound values are intentional when coverage criteria fail.

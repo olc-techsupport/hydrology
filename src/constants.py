@@ -42,7 +42,7 @@ USGS_FIELD_MEASUREMENTS_URL   = f"{USGS_WATERDATA_OGC_BASE}/field-measurements/i
 CARTER_2007_INVENTORY_URL = "https://pubs.usgs.gov/sim/2993/includes/sim2993_data.xls"
 CENSUS_TIGER_BASE   = "https://www2.census.gov/geo/tiger"
 NHD_FLOWLINE_URL    = "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3/query"
-WBD_HUC8_URL        = "https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/12/query"
+WBD_HUC8_URL        = "https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer/4/query"
 NOAA_DROUGHT_BASE   = "https://www.ncei.noaa.gov/pub/data/cirs/climdiv"
 MACA_THREDDS_BASE   = "http://thredds.northwestknowledge.net:8080/thredds/dodsC/agg_macav2metdata_"
 

@@ -1,6 +1,6 @@
-slope,slope_per_decade,p_value,significant,direction,site_no,site_name,nation,n_years
-0.010838,0.1084,0.718,False,Declining,430027102311801,35N44W17DBCA (OST Shallow North well),Oglala Lakota,40
-0.008101,0.081,0.498,False,Declining,430055101440002,40N37W30DDDD2 (JA-79A),Oglala Lakota,44
--0.063961,-0.6396,0.122,False,Rising/Stable,430744101593201,36N40W02ABA (BT-78B),Oglala Lakota,45
--0.28125,-2.8125,0.0,True,Rising/Stable,433020101394201,41N37W24DDDD (JA-80A),Oglala Lakota,42
--0.475,-4.75,0.0,True,Rising/Stable,433100102002101,41N39W19ACAA (JA-79B),Oglala Lakota,45
+site_no,n_years,slope,slope_per_decade,p_value,significant,direction
+430715101444701,25,0.118333,1.1833,0.129,False,Increasing
+430949101292701,25,-0.028413,-0.2841,0.012,True,Decreasing
+431018101152001,25,0.055291,0.5529,0.44,False,Increasing
+431136101200901,25,-0.181389,-1.8139,0.135,False,Decreasing
+431255101212001,25,-0.06225,-0.6225,0.216,False,Decreasing

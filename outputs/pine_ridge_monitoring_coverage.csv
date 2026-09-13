@@ -1,2 +1,2 @@
-common_name,area_km2,wells_within_50km,nearest_well_km,density_per_1000km2,is_study_area
-Oglala Lakota,11275.0,1748,0.8,155.03,True
+area_km2,context_buffer_km,inventory_sites_inside,contextual_inventory_sites,inventory_density_per_1000km2,note
+11275.039648129095,20,2555,1268,226.60674194826086,Site inventory presence is not evidence of current monitoring; see notebook 02.

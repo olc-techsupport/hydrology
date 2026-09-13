@@ -1,0 +1,19 @@
+CharacteristicName,assessment_reason,results
+Arsenic,Eligible,174
+Arsenic,No numeric measurement,87
+Arsenic,Unsupported or ambiguous unit/analyte basis,2
+Fluoride,Eligible,18
+Fluoride,No numeric measurement,1
+Nitrate,Censored/unreported result; not treated as an exact concentration,2
+Nitrate,Eligible,8
+Nitrate,No numeric measurement,131
+Nitrate,Unsupported or ambiguous unit/analyte basis,281
+Total dissolved solids,Eligible,1351
+Total dissolved solids,No numeric measurement,15
+Total dissolved solids,Unsupported or ambiguous unit/analyte basis,12
+Turbidity,Censored/unreported result; not treated as an exact concentration,1
+Turbidity,No numeric measurement,173
+Turbidity,No universal ambient-water turbidity drinking-water compliance comparison,1365
+pH,Eligible,63
+pH,No numeric measurement,24
+pH,Unsupported or ambiguous unit/analyte basis,3257

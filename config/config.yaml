@@ -18,11 +18,15 @@ study_area:
   reservation_name: "Pine Ridge Reservation"
   # Screening envelope for Pine Ridge and immediately adjacent hydrologic context.
   # Inclusion in this box does not imply that a site is within the Reservation.
-  hydrologic_context_bbox: [-103.5, 42.5, -101.5, 43.8]
+  # Derived from the Census boundary at run time; buffer measured in EPSG:5070.
+  context_buffer_km: 20
   centroid: {lat: 43.35, lon: -102.09}
   climate_division: 7
 
 analysis: {start_year: 2000, end_year: 2024, base_period_start: 2000, base_period_end: 2020}
+quality: {minimum_daily_coverage: 0.9, minimum_groundwater_years: 5, minimum_groundwater_observations_per_year: 2, reliability_threshold_cfs: 1.0}
+groundwater_selection: {mode: discovery, maximum_wells: 5, recent_since: "2020-01-01", maximum_distance_km: 20}
+climate: {models: [BNU-ESM, CanESM2], member: r1i1p1, scenarios: [rcp45, rcp85], baseline_start: 1981, baseline_end: 2005}
 
 # Sites may be outside the Census boundary when needed to describe connected
 # watersheds or upstream/downstream conditions. Every gauge has a rationale.

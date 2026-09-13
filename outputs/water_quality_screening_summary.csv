@@ -1,0 +1,7 @@
+characteristic,total_results,eligible_results,flagged_results,flagged_pct,excluded_results
+Arsenic,263,174,39,22.413793103448278,89
+Fluoride,19,18,0,0.0,1
+Nitrate,422,8,0,0.0,414
+Total dissolved solids,1378,1351,1009,74.68541820873428,27
+Turbidity,1539,0,0,,1539
+pH,3344,63,0,0.0,3281

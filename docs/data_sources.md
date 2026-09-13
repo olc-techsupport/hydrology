@@ -33,3 +33,8 @@ The repository-level artifact inventory is [`../outputs/provenance_manifest.csv`
 ## Interpretation boundary
 
 The source registry describes provenance and known limitations. It must not assert why a monitoring gap exists, characterize a program's performance, identify a contaminant source, or make a health, regulatory, or management conclusion unless the claim is supported by cited evidence and has received the applicable review. Use neutral descriptions of coverage until then.
+
+
+## Implemented provenance
+
+The per-notebook `outputs/provenance_XX.json` manifests replace the previous manually maintained manifest. They record exact query-cache and static-source hashes, code/configuration hashes, output/dependency hashes, retrieval/run time and method metadata. Downstream notebooks validate dependencies. Model caches retain units, calendar and selected grid coordinates. WQP result exports retain source metadata and exclusion reasons. See `corrections_2026_09.md`.

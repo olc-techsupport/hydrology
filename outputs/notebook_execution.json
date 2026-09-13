@@ -1,0 +1,37 @@
+[
+  {
+    "notebook": "01_watershed_regional_context.ipynb",
+    "status": "passed",
+    "seconds": 110.0
+  },
+  {
+    "notebook": "02_groundwater_monitoring.ipynb",
+    "status": "passed",
+    "seconds": 14.3
+  },
+  {
+    "notebook": "03_surface_water_reliability.ipynb",
+    "status": "passed",
+    "seconds": 11.0
+  },
+  {
+    "notebook": "04_water_quality_context.ipynb",
+    "status": "passed",
+    "seconds": 12.4
+  },
+  {
+    "notebook": "05_drought_water_stress.ipynb",
+    "status": "passed",
+    "seconds": 7.8
+  },
+  {
+    "notebook": "06_compound_water_stress_index.ipynb",
+    "status": "passed",
+    "seconds": 7.1
+  },
+  {
+    "notebook": "07_climate_projections_water.ipynb",
+    "status": "passed",
+    "seconds": 8.8
+  }
+]

@@ -39,3 +39,6 @@ outputs/pine_ridge_context_streams.geojson
 
 # Word
 ~$*.docx
+
+# Large stream datasets remain local, including archived copies.
+outputs/**/nhd_streams_primary.geojson
